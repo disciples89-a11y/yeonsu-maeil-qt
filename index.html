@@ -44,6 +44,17 @@ em.r{font-style:normal;color:var(--red)}
 footer{text-align:center;font-size:12px;color:#9a8c78;padding:10px 18px 30px}
 .toast{position:fixed;left:50%;bottom:70px;transform:translateX(-50%);background:#2a2230;color:#fff;padding:8px 16px;border-radius:20px;font-size:13px;opacity:0;transition:.25s;pointer-events:none;z-index:9}.toast.on{opacity:.95}
 @media print{.hero,nav.tabs,.tools,.actions,.pager,footer{display:none}.day[hidden]{display:block!important}.day{page-break-before:always}body{background:#fff;font-size:12pt}}
+
+.player{position:sticky;top:64px;z-index:4;background:#fffdf7f2;backdrop-filter:blur(6px);border:1px solid #dccfb9;border-radius:14px;padding:9px 12px;margin:0 0 14px;box-shadow:0 2px 8px #0001}
+.player .prow{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.player .ptitle{font-size:.82em;color:var(--olive);font-weight:700;margin-right:auto}
+.player button,.player select{font:inherit;font-size:.82em;border:1px solid #cdbfa8;background:#fff;color:var(--brown);border-radius:10px;padding:5px 11px;cursor:pointer}
+.player button.go{background:var(--violet);border-color:var(--violet);color:#fff}
+.player .pstat{font-size:.76em;color:#8a7358;margin-top:4px;min-height:1.2em}
+.player.off{display:none}
+.sermon .reading{background:#fff3c4;border-radius:6px;box-shadow:0 0 0 4px #fff3c4}
+.sermon [data-tts]{cursor:pointer}
+@media print{.player{display:none}}
 </style></head><body>
 <header class="hero"><div class="ch">연수소망교회</div><h1>매일성경 QT</h1><div class="sub">2026년 12월 7일(월) ~ 12일(토) · 이사야 46-50장</div><div class="lent">대림절 묵상</div></header>
 <nav class="tabs"><a class="tab" href="#1207" data-id="1207"><span class="tn">7</span><span class="td">월</span><span class="tr">사 46:1-13</span></a><a class="tab" href="#1208" data-id="1208"><span class="tn">8</span><span class="td">화</span><span class="tr">사 47:1-15</span></a><a class="tab" href="#1209" data-id="1209"><span class="tn">9</span><span class="td">수</span><span class="tr">사 48:1-11</span></a><a class="tab" href="#1210" data-id="1210"><span class="tn">10</span><span class="td">목</span><span class="tr">사 48:12-22</span></a><a class="tab" href="#1211" data-id="1211"><span class="tn">11</span><span class="td">금</span><span class="tr">사 49:1-13</span></a><a class="tab" href="#1212" data-id="1212"><span class="tn">12</span><span class="td">토</span><span class="tr">사 49:14-50:3</span></a></nav>
@@ -54,7 +65,7 @@ footer{text-align:center;font-size:12px;color:#9a8c78;padding:10px 18px 30px}
 <div class="dref">이사야 46:1-13</div>
 <div class="orn"><i></i><span>✝</span><i></i></div>
 <div class="hymn"><b>함께 할 찬송</b><ul><li>새 찬송가 105장, 오랫동안 기다리던</li><li>새 찬송가 104장, 곧 오소서 임마누엘</li></ul></div>
-<div class="sermon"><h2>서론</h2>
+<div class="player" data-player><div class="prow"><span class="ptitle">본문 듣기</span><button class="go" data-act="play">▶ 듣기</button><button data-act="pause" hidden>⏸ 멈춤</button><button data-act="stop" hidden>⏹ 정지</button><select data-rate aria-label="읽는 속도"><option value="0.85">느리게</option><option value="1" selected>보통</option><option value="1.2">빠르게</option></select></div><div class="pstat" data-stat>서론, 본론, 결론, 함께 하는 기도를 읽어 드립니다. 읽는 중에 문단을 누르면 그 문단부터 다시 읽습니다.</div></div><div class="sermon"><h2>서론</h2>
 <p>사랑하는 형제자매 여러분, 어렸을 때 먼 길을 걷다가 다리가 아파서 주저앉았던 기억이 있으십니까? 더는 못 걷겠다고 울먹이는 아이를 아버지가 말없이 등에 업어 주십니다. 그 등에서 느끼던 따뜻함과 든든함은 어른이 된 뒤에도 오래 마음에 남습니다.</p>
 <p>대림절 둘째 주간을 지나는 이 아침, 우리는 그보다 더 크고 깊은 등을 묵상합니다. <em class="r">우리의 짐을 대신 지시려고 낮은 자리로 찾아오시는 주님의 오심입니다.</em></p>
 <p class="tr">오늘 본문 이사야 46장은 바빌론의 신들이 쓰러지는 장면으로 시작합니다. 앞 장에서 고레스를 통해 바빌론이 무너질 것이라는 말씀을 들은 백성에게, 하나님은 바빌론이 섬기던 신들이 어떤 처지가 되는지를 보여 주십니다. 1절부터 7절까지는 사람이 떠메고 다녀야 하는 우상과 사람을 안고 다니시는 하나님이 대비되고, 8절부터 13절까지는 흔들리는 백성에게 하나님의 계획이 반드시 이루어진다고 약속하십니다.</p>
@@ -101,7 +112,7 @@ footer{text-align:center;font-size:12px;color:#9a8c78;padding:10px 18px 30px}
 <div class="dref">이사야 47:1-15</div>
 <div class="orn"><i></i><span>✝</span><i></i></div>
 <div class="hymn"><b>함께 할 찬송</b><ul><li>새 찬송가 102장, 영원한 문아 열려라</li><li>새 찬송가 99장, 주님 앞에 떨며 서서</li></ul></div>
-<div class="sermon"><h2>서론</h2>
+<div class="player" data-player><div class="prow"><span class="ptitle">본문 듣기</span><button class="go" data-act="play">▶ 듣기</button><button data-act="pause" hidden>⏸ 멈춤</button><button data-act="stop" hidden>⏹ 정지</button><select data-rate aria-label="읽는 속도"><option value="0.85">느리게</option><option value="1" selected>보통</option><option value="1.2">빠르게</option></select></div><div class="pstat" data-stat>서론, 본론, 결론, 함께 하는 기도를 읽어 드립니다. 읽는 중에 문단을 누르면 그 문단부터 다시 읽습니다.</div></div><div class="sermon"><h2>서론</h2>
 <p>사랑하는 형제자매 여러분, 어떤 일을 오래 맡다 보면 은근히 '내가 아니면 안 된다'는 마음이 들 때가 있습니다. 그러다가 몸이 아파 며칠 자리를 비우게 되었는데, 그동안 일이 별 탈 없이 돌아가는 것을 보고 마음이 묘해진 적은 없으십니까? 고마운 일이면서도 한편으로는 스스로 얼마나 높은 자리에 앉아 있었는지를 깨닫게 됩니다.</p>
 <p>대림절은 그렇게 높아진 마음을 내려놓고 낮은 자리로 오시는 주님을 맞이하는 시간입니다. 교회는 오래전부터 이 기간에 마음의 문을 열고, 오실 왕을 기다리며 자신을 돌아보아 왔습니다. <em class="r">낮은 곳으로 찾아오시는 주님을 맞으려면 우리의 높아진 마음부터 내려놓아야 합니다.</em></p>
 <p class="tr">오늘 본문 이사야 47장은 바빌론을 향한 말씀입니다. 바빌론은 한때 세상의 여왕으로 불리며 이스라엘 백성을 포로로 붙잡고 있던 나라입니다. 1절부터 4절은 높은 보좌에서 티끌 위로 내려앉게 되는 바빌론의 모습을 그리고, 5절부터 9절은 그렇게 된 까닭을 말합니다. 10절부터 15절은 자신이 의지하던 지혜와 점술이 아무 도움이 되지 못한다고 경고합니다.</p>
@@ -146,7 +157,7 @@ footer{text-align:center;font-size:12px;color:#9a8c78;padding:10px 18px 30px}
 <div class="dref">이사야 48:1-11</div>
 <div class="orn"><i></i><span>✝</span><i></i></div>
 <div class="hymn"><b>함께 할 찬송</b><ul><li>새 찬송가 98장, 예수님 오소서</li><li>새 찬송가 103장, 우리 주님 예수께</li></ul></div>
-<div class="sermon"><h2>서론</h2>
+<div class="player" data-player><div class="prow"><span class="ptitle">본문 듣기</span><button class="go" data-act="play">▶ 듣기</button><button data-act="pause" hidden>⏸ 멈춤</button><button data-act="stop" hidden>⏹ 정지</button><select data-rate aria-label="읽는 속도"><option value="0.85">느리게</option><option value="1" selected>보통</option><option value="1.2">빠르게</option></select></div><div class="pstat" data-stat>서론, 본론, 결론, 함께 하는 기도를 읽어 드립니다. 읽는 중에 문단을 누르면 그 문단부터 다시 읽습니다.</div></div><div class="sermon"><h2>서론</h2>
 <p>사랑하는 형제자매 여러분, 오래된 은수저가 검게 변해 있는 것을 보신 적이 있으십니까? 어머니들은 그것을 버리지 않고 오래 문질러 닦으셨습니다. 닦는 일은 거칠고 힘든 일입니다. 그러나 그렇게 닦고 나면 어둡던 은수저가 다시 환하게 빛납니다. 닦는 사람이 애쓰는 것은 그것을 버리려는 것이 아니라 계속 쓰려는 마음이 있기 때문입니다.</p>
 <p>대림절을 지나는 이 아침, 오실 주님을 맞으려고 마음을 닦는 시간에 하나님께서 우리를 다루시는 손길을 묵상해 보려고 합니다. <em class="r">하나님은 버리시려고 우리를 다루시는 분이 아니라, 끝까지 참으시며 우리를 붙드시는 분입니다.</em></p>
 <p class="tr">오늘 본문 이사야 48장은 하나님의 백성을 향한 책망으로 시작합니다. 1절과 2절에서 하나님은 주의 이름으로 맹세하고 이스라엘의 하나님을 섬긴다고 말하면서도 진실과 공의가 없는 사람들을 부르십니다. 3절부터 8절은 그들의 완고함을 지적하시고, 9절부터 11절은 그런데도 그들을 파멸시키지 않으시는 이유를 밝히십니다.</p>
@@ -190,7 +201,7 @@ footer{text-align:center;font-size:12px;color:#9a8c78;padding:10px 18px 30px}
 <div class="dref">이사야 48:12-22</div>
 <div class="orn"><i></i><span>✝</span><i></i></div>
 <div class="hymn"><b>함께 할 찬송</b><ul><li>새 찬송가 101장, 이새의 뿌리에서</li><li>새 찬송가 97장, 정혼한 처녀에게</li></ul></div>
-<div class="sermon"><h2>서론</h2>
+<div class="player" data-player><div class="prow"><span class="ptitle">본문 듣기</span><button class="go" data-act="play">▶ 듣기</button><button data-act="pause" hidden>⏸ 멈춤</button><button data-act="stop" hidden>⏹ 정지</button><select data-rate aria-label="읽는 속도"><option value="0.85">느리게</option><option value="1" selected>보통</option><option value="1.2">빠르게</option></select></div><div class="pstat" data-stat>서론, 본론, 결론, 함께 하는 기도를 읽어 드립니다. 읽는 중에 문단을 누르면 그 문단부터 다시 읽습니다.</div></div><div class="sermon"><h2>서론</h2>
 <p>사랑하는 형제자매 여러분, 하루 종일 얼마나 많은 소리 속에서 살고 계십니까? 아침부터 울려 대는 휴대전화 알림, 끊임없이 쏟아지는 뉴스, 머릿속을 맴도는 걱정의 목소리까지 합치면 조용한 시간이 거의 없습니다. 그러다 어느 날 강가에 앉아 물소리를 들으면 마음이 신기하게 가라앉습니다. 소리가 없어서가 아니라 마음을 고르게 해 주는 소리를 들었기 때문입니다.</p>
 <p>대림절은 그렇게 우리를 소란한 소리에서 불러내어 하나님의 음성 앞에 앉히는 시간입니다. <em class="r">가장 큰 소리가 아니라 나를 살리는 소리에 귀를 기울이는 때입니다.</em></p>
 <p class="tr">오늘 본문 이사야 48장의 뒷부분은 앞부분의 책망에 이어지는 말씀입니다. 12절부터 16절은 처음이요 마지막이신 하나님이 백성을 다시 부르시는 장면이고, 17절부터 19절은 가르치고 인도하시는 하나님의 안타까운 마음을 담고 있습니다. 20절과 21절은 바빌론에서 나오라는 부르심과 광야에서 물을 내신 출애굽의 기억을 전하고, 22절은 짧고 무거운 경고로 끝납니다.</p>
@@ -236,7 +247,7 @@ footer{text-align:center;font-size:12px;color:#9a8c78;padding:10px 18px 30px}
 <div class="dref">이사야 49:1-13</div>
 <div class="orn"><i></i><span>✝</span><i></i></div>
 <div class="hymn"><b>함께 할 찬송</b><ul><li>새 찬송가 96장, 예수님은 누구신가</li><li>새 찬송가 117장, 만백성 기뻐하여라</li></ul></div>
-<div class="sermon"><h2>서론</h2>
+<div class="player" data-player><div class="prow"><span class="ptitle">본문 듣기</span><button class="go" data-act="play">▶ 듣기</button><button data-act="pause" hidden>⏸ 멈춤</button><button data-act="stop" hidden>⏹ 정지</button><select data-rate aria-label="읽는 속도"><option value="0.85">느리게</option><option value="1" selected>보통</option><option value="1.2">빠르게</option></select></div><div class="pstat" data-stat>서론, 본론, 결론, 함께 하는 기도를 읽어 드립니다. 읽는 중에 문단을 누르면 그 문단부터 다시 읽습니다.</div></div><div class="sermon"><h2>서론</h2>
 <p>사랑하는 형제자매 여러분, 오랫동안 정성을 쏟았는데도 결과가 눈에 보이지 않아 마음이 허탈했던 적이 있으십니까? 매일 집안을 돌보고, 아픈 가족을 간호하고, 자녀를 위해 기도했는데 아무도 알아주지 않는 것 같은 날이 있습니다. 그럴 때 마음속에서 "내가 괜히 이렇게 애쓰고 있는 것은 아닐까" 하는 말이 올라옵니다.</p>
 <p>대림절을 지나는 이 아침, 그런 마음을 안고 오늘 본문을 읽으려고 합니다. <em class="r">눈에 보이는 열매가 없는 날에도 하나님은 나를 붙들고 계시며, 그 수고를 잊지 않으십니다.</em></p>
 <p class="tr">오늘 본문 이사야 49장은 흔히 '종의 노래'로 불립니다. 이 노래에서 종은 직접 자신의 이야기를 들려줍니다. 1절부터 3절은 하나님이 모태에서부터 종을 부르시고 준비하셨다고 말합니다. 4절은 종이 헛수고 같았다고 고백하는 대목이고, 5절부터 7절은 하나님이 그에게 더 큰 사명을 주시는 장면입니다. 8절부터 13절은 갇힌 사람들에게 나오라고 하시는 구원의 약속과 찬양으로 마무리됩니다.</p>
@@ -279,7 +290,7 @@ footer{text-align:center;font-size:12px;color:#9a8c78;padding:10px 18px 30px}
 <div class="dref">이사야 49:14-50:3</div>
 <div class="orn"><i></i><span>✝</span><i></i></div>
 <div class="hymn"><b>함께 할 찬송</b><ul><li>새 찬송가 91장, 슬픈 마음 있는 사람</li><li>새 찬송가 120장, 오 베들레헴 작은 골</li></ul></div>
-<div class="sermon"><h2>서론</h2>
+<div class="player" data-player><div class="prow"><span class="ptitle">본문 듣기</span><button class="go" data-act="play">▶ 듣기</button><button data-act="pause" hidden>⏸ 멈춤</button><button data-act="stop" hidden>⏹ 정지</button><select data-rate aria-label="읽는 속도"><option value="0.85">느리게</option><option value="1" selected>보통</option><option value="1.2">빠르게</option></select></div><div class="pstat" data-stat>서론, 본론, 결론, 함께 하는 기도를 읽어 드립니다. 읽는 중에 문단을 누르면 그 문단부터 다시 읽습니다.</div></div><div class="sermon"><h2>서론</h2>
 <p>사랑하는 형제자매 여러분, 잊어서는 안 되는 일이 있을 때 손바닥에 전화번호나 메모를 적어 두었던 기억이 있으십니까? 종이는 잃어버릴 수 있고 기억은 흐려질 수 있어서, 사람들은 눈에 가장 잘 띄는 손에 중요한 것을 적어 둡니다. 손은 하루에도 수십 번 우리 눈앞을 지나가기 때문입니다.</p>
 <p>그런데 오늘 본문에서 하나님은 놀라운 말씀을 하십니다. 우리의 이름을 하나님 자신의 손바닥에 새기셨다는 것입니다. 대림절을 지나는 이 아침, 이 말씀을 마음 깊이 붙들고 싶습니다. <em class="r">하나님은 단 한 번도 우리를 잊으신 적이 없는 분입니다.</em></p>
 <p class="tr">오늘 본문은 시온의 탄식으로 시작합니다. 49장 14절에서 시온은 "주께서 나를 버리셨고, 주께서 나를 잊으셨다"고 말합니다. 오랜 포로 생활 속에서 하나님이 침묵하신다고 느낀 백성의 아픈 고백입니다. 15절부터 21절은 그 탄식에 대한 하나님의 응답이고, 22절부터 26절은 그 약속이 어떻게 이루어질지를 이야기합니다. 50장 1절부터 3절은 하나님이 왜 침묵하셨는지, 그리고 하나님의 손이 짧지 않다는 것을 말씀하십니다.</p>
@@ -341,4 +352,67 @@ footer{text-align:center;font-size:12px;color:#9a8c78;padding:10px 18px 30px}
   if(navigator.share){navigator.share({title:title,url:url}).catch(function(){});return;}
   if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(function(){toast('링크를 복사했습니다')},function(){prompt('링크를 복사하세요',url)});}else{prompt('링크를 복사하세요',url);}
  };});
+})();</script><script>
+(function(){
+ var syn=window.speechSynthesis; 
+ var players=document.querySelectorAll('[data-player]');
+ if(!syn||typeof SpeechSynthesisUtterance==='undefined'){players.forEach(function(p){p.querySelector('.prow').innerHTML='<span class="ptitle">이 브라우저에서는 읽어주기를 지원하지 않습니다. 크롬이나 사파리로 열어 주세요.</span>';});return;}
+ var voices=[],voice=null;
+ function pick(){voices=syn.getVoices()||[];var ko=voices.filter(function(v){return /^ko/i.test(v.lang.replace('_','-'))});
+  if(!ko.length){voice=null;return;}
+  var pref=ko.filter(function(v){return /natural|google|premium|enhanced|yuna|sun-?hi|heami|seoyeon/i.test(v.name)});
+  voice=(pref[0]||ko[0]);}
+ pick(); if(syn.onvoiceschanged!==undefined){syn.onvoiceschanged=pick;}
+ var queue=[],idx=0,playing=false,paused=false,token=0,cur=null,article=null;
+ function clean(t){return t.replace(/\s+/g,' ').replace(/(\d+)-(\d+)절/g,'$1절에서 $2절').replace(/(\d+)-(\d+)장/g,'$1장에서 $2장').trim();}
+ function split(t){var out=[],parts=t.split(/(?<=[.?!])\s+/);parts.forEach(function(s){while(s.length>130){var k=s.lastIndexOf(', ',130);if(k<40)k=s.lastIndexOf(' ',130);if(k<40)k=130;out.push(s.slice(0,k+1));s=s.slice(k+1).trim();}if(s)out.push(s);});return out;}
+ function build(art,fromEl){
+  var q=[],skip=false,sermon=art.querySelector('.sermon');
+  Array.prototype.forEach.call(sermon.children,function(el){
+   var tag=el.tagName;
+   if(tag==='H2'){skip=(el.textContent.trim()==='함께 할 기도');}
+   if(skip||tag==='FIGURE'||tag==='OL')return;
+   var text='';
+   if(el.classList.contains('verse')){var lab=el.querySelector('.vl');text=(lab?lab.textContent+'. ':'')+el.textContent.replace(lab?lab.textContent:'','');}
+   else{text=el.textContent;}
+   text=clean(text); if(!text)return;
+   el.setAttribute('data-tts','1');
+   split(text).forEach(function(s,i){q.push({el:el,text:s,first:i===0});});
+  });
+  if(fromEl){var k=q.findIndex(function(x){return x.el===fromEl});if(k>0){q=q.slice(k);}}
+  return q;}
+ function ui(p){return {play:p.querySelector('[data-act=play]'),pause:p.querySelector('[data-act=pause]'),stop:p.querySelector('[data-act=stop]'),stat:p.querySelector('[data-stat]'),rate:p.querySelector('[data-rate]')};}
+ function setUi(){players.forEach(function(p){var u=ui(p),mine=article&&p.closest('article')===article;
+  u.play.hidden=mine&&playing&&!paused; u.play.textContent=(mine&&paused)?'▶ 이어서 듣기':'▶ 듣기';
+  u.pause.hidden=!(mine&&playing&&!paused); u.stop.hidden=!(mine&&(playing||paused));});}
+ function mark(el){if(cur&&cur!==el)cur.classList.remove('reading');cur=el;if(el){el.classList.add('reading');try{el.scrollIntoView({block:'center',behavior:'smooth'});}catch(e){}}}
+ function status(msg){if(!article)return;var s=article.querySelector('[data-stat]');if(s)s.textContent=msg;}
+ function speakNext(my){
+  if(my!==token||!playing||paused)return;
+  if(idx>=queue.length){finish('다 읽었습니다.');return;}
+  var item=queue[idx];mark(item.el);
+  var u=new SpeechSynthesisUtterance(item.text);u.lang='ko-KR';if(voice)u.voice=voice;
+  var sel=article.querySelector('[data-rate]');u.rate=sel?parseFloat(sel.value):1;
+  status('읽는 중 ('+(idx+1)+' / '+queue.length+')');
+  u.onend=function(){if(my!==token)return;idx++;speakNext(my);};
+  u.onerror=function(e){if(my!==token)return;if(e&&(e.error==='canceled'||e.error==='interrupted'))return;idx++;speakNext(my);};
+  syn.speak(u);}
+ function finish(msg){token++;playing=false;paused=false;syn.cancel();mark(null);status(msg||'');setUi();}
+ function start(art,fromEl){
+  syn.cancel();token++;article=art;queue=build(art,fromEl);idx=0;playing=true;paused=false;setUi();
+  if(!voice){status('한국어 음성을 찾지 못했습니다. 기기 설정에서 한국어 음성을 설치하면 들을 수 있습니다.');}
+  var my=token;setTimeout(function(){speakNext(my);},60);}
+ document.addEventListener('click',function(e){
+  var b=e.target.closest('[data-act]');
+  if(b){var art=b.closest('article'),act=b.getAttribute('data-act');
+   if(act==='play'){ if(paused&&article===art){paused=false;playing=true;token++;setUi();var my=token;speakNext(my);} else {if(playing&&article&&article!==art)finish('');start(art);} }
+   else if(act==='pause'){paused=true;token++;syn.cancel();setUi();status('멈춤 ('+(idx+1)+' / '+queue.length+')');}
+   else if(act==='stop'){finish('정지했습니다.');}
+   return;}
+  var t=e.target.closest('[data-tts]');
+  if(t&&!window.getSelection().toString()){var art2=t.closest('article');if(art2&&!art2.hidden&&t.closest('.sermon')&&playing&&article===art2){start(art2,t);}}
+ });
+ document.querySelectorAll('[data-rate]').forEach(function(s){s.addEventListener('change',function(){var art=s.closest('article');if(playing&&!paused&&article===art){var keep=idx;syn.cancel();token++;var my=token;idx=keep;setTimeout(function(){speakNext(my);},60);}});});
+ window.addEventListener('hashchange',function(){if(playing||paused)finish('');});
+ window.addEventListener('pagehide',function(){syn.cancel();});
 })();</script></body></html>
